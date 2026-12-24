@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Kova</string>
+    <string name="privacy_title">Kova Privacy Policy</string>
+    <string name="notification_channel_name">Focus session</string>
+    <string name="notification_channel_description">Shows the remaining time in your active Kova focus session.</string>
+</resources>

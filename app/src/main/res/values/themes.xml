@@ -1,0 +1,15 @@
+<resources>
+    <style name="Theme.Kova" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#2EA043</item>
+        <item name="colorOnPrimary">#07140B</item>
+        <item name="colorSecondary">#69B782</item>
+        <item name="android:colorAccent">#2EA043</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#0F1419</item>
+        <item name="android:navigationBarColor">#0F1419</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">#0F1419</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
